@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francis James Valenton | Educator & LMS Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root { --brand-blue: #1e40af; --bg-main: #ffffff; --bg-alt: #f8fafc; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-main); color: #1e293b; scroll-behavior: smooth; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        .nav-glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(8px); border-bottom: 1px solid #e2e8f0; }
+        .section-padding { padding: 5rem 1.5rem; }
+        .portfolio-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid #e2e8f0; }
+        .portfolio-card:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); border-color: #1e40af; }
+        .tech-badge { background: #f1f5f9; color: #475569; padding: 4px 12px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 w-full z-50 nav-glass px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter text-blue-900">FRANCIS VALENTON</span>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-slate-500">
+                <a href="#home" class="hover:text-blue-700 transition">Home</a>
+                <a href="#experience" class="hover:text-blue-700 transition">Experience</a>
+                <a href="#portfolio" class="hover:text-blue-700 transition">Portfolio</a>
+                <a href="#credentials" class="hover:text-blue-700 transition">Credentials</a>
+            </div>
+            <a href="resume.pdf" download class="bg-blue-800 text-white px-6 py-2 rounded text-xs font-bold hover:bg-blue-900 transition">DOWNLOAD CV</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="pt-40 pb-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-blue-700 font-bold tracking-widest text-xs uppercase">Educator & LMS Specialist</span>
+                <h1 class="text-5xl md:text-7xl font-bold text-slate-900 mt-4 leading-tight">Bridging Pedagogy with <span class="italic text-blue-800">Technology.</span></h1>
+                <p class="text-lg text-slate-600 mt-6 leading-relaxed">
+                    With over 6 years of experience, I specialize in curriculum design, LMS implementation, and high-quality academic content development for K-12 and higher education.
+                </p>
+                <div class="mt-8 flex space-x-4">
+                    <a href="mailto:francisvalenton@gmail.com" class="bg-slate-900 text-white px-8 py-3 font-bold">Contact Me</a>
+                    <a href="#portfolio" class="border border-slate-300 px-8 py-3 font-bold hover:bg-slate-50">View Work</a>
+                </div>
+            </div>
+            <div class="relative">
+                <!-- PHOTO INPUT: Replace src with your professional photo link -->
+                <img src="profile.jpg" alt="Francis Valenton" class="rounded-2xl shadow-2xl w-full h-[500px] object-cover bg-slate-100">
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 shadow-xl rounded-xl hidden md:block">
+                    <p class="text-3xl font-bold text-blue-800 italic serif">6+ Years</p>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Global Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="bg-slate-50 section-padding">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center">Professional Career</h2>
+            
+            <div class="space-y-12">
+                <!-- Experience Item 1 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200">
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900">JHS/SHS English Teacher</h3>
+                            <p class="text-blue-700 font-semibold">San Roque Catholic School Inc.</p>
+                        </div>
+                        <span class="text-slate-400 font-bold text-sm">2023 – PRESENT</span>
+                    </div>
+                    <ul class="text-slate-600 space-y-2 text-sm leading-relaxed">
+                        <li>• Delivering dynamic English, literature, and media literacy lessons for Grades 8–12.</li>
+                        <li>• Leveraging <strong>Genyo LMS, Quipper, and Google Classroom</strong> for blended instruction.</li>
+                        <li>• Designing curriculum-aligned assessments to measure learning outcomes effectively.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200">
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900">Learning Integration Specialist</h3>
+                            <p class="text-blue-700 font-semibold">DIWA Learning Systems Inc.</p>
+                        </div>
+                        <span class="text-slate-400 font-bold text-sm">2019 – 2023</span>
+                    </div>
+                    <ul class="text-slate-600 space-y-2 text-sm leading-relaxed">
+                        <li>• Spearheaded LMS adoption for <strong>100+ educators</strong>, enabling uninterrupted remote learning.</li>
+                        <li>• Collaborated with subject matter experts to digitize K-12 instructional materials.</li>
+                        <li>• Led quality assurance processes for digital content across multiple private schools.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200">
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900">Academic & Content Writer</h3>
+                            <p class="text-blue-700 font-semibold">Writers Venture</p>
+                        </div>
+                        <span class="text-slate-400 font-bold text-sm">2022 – PRESENT</span>
+                    </div>
+                    <p class="text-slate-600 text-sm">Producing publication-ready content for international clients using APA, MLA, and Chicago standards with a 100% on-time delivery rate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="section-
